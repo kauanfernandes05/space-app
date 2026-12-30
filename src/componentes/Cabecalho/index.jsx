@@ -9,15 +9,11 @@ const HeaderEstilizado = styled.header`
         max-width: 212px;
     }
 `
-
 const Cabecalho = () => {
-    return(
-        <>
-            <HeaderEstilizado> 
-                <img src="/imagens/logo.png" alt="" />
-                <CampoTexto />
-            </HeaderEstilizado>
-        </>
+    return(<HeaderEstilizado> 
+        <img src="/imagens/logo.png" alt="" />
+        <CampoTexto />
+    </HeaderEstilizado>    
     )
 }
 
